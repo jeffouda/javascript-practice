@@ -12,8 +12,8 @@ console.log(teaType);
 let user = { firstname: "jeff" };
 console.log(user);
 
-//how to borrow values
-let getScore = score; //borrowing the value of 'score used ealier' using variable name.
+//how to change values
+let getScore = score; //changing the value of 'score used ealier' using variable name.
 console.log(getScore);
 //changing values.
 let gameName = "spiderman";
@@ -59,14 +59,14 @@ console.log(num1 != num3);
 let isLoggedout = true;
 let isPaid = true;
 
-console.log(isLoggedout && isPaid);
+console.log(isLoggedout && isPaid); 
 
 let isEmailuser = true;
 let isGoogleuser = false;
 
-console.log(isEmailuser || isGoogleuser);*/
+console.log(isEmailuser || isGoogleuser);
 
 let isGithubuser = true;
 let isFacebookuser = false;
 
-console.log(isGithubuser || isFacebookuser);
+console.log(isGithubuser || isFacebookuser);*/
